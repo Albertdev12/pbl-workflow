@@ -394,3 +394,4 @@
 {"n_decisions": 33, "n_verified": 33, "n_pending": 0, "n_samples": 98, "win_rate": 0.5102, "avg_excess": 0.0057, "asof": "2026-12-17", "time": "2026-12-17 21:37:52"}
 {"n_decisions": 33, "n_verified": 33, "n_pending": 0, "n_samples": 98, "win_rate": 0.5102, "avg_excess": 0.0057, "asof": "2026-12-17", "time": "2026-12-17 23:02:59"}
 {"n_decisions": 33, "n_verified": 33, "n_pending": 0, "n_samples": 98, "win_rate": 0.5102, "avg_excess": 0.0057, "asof": "2026-12-17", "time": "2026-12-17 23:16:55"}
+{"n_decisions": 33, "n_verified": 33, "n_pending": 0, "n_samples": 98, "win_rate": 0.5102, "avg_excess": 0.0057, "asof": "2026-12-18", "time": "2026-12-18 14:01:20"}
